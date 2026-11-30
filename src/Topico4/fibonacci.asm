@@ -20,8 +20,8 @@ loop:
 	tox R2        ; X = c
 	lt            ; X = 1 se c < b (estourou 15)
 	if            ; se estourou, pula a proxima linha
-	goto continua ; nao estourou: segue
-	goto fim      ; estourou: termina
+	goto continua ; nao estourou: continua a vida
+	goto fim      ; estourou: termina por aqui
 
 continua:
 	tox R3
@@ -40,4 +40,4 @@ continua:
 	goto loop
 
 fim:
-	goto fim      ; fica preso aqui (programa parou)
+	goto fim      ; fica preso aqui (hora da verdade se deu verto)
